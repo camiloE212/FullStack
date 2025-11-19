@@ -1,0 +1,5 @@
+- bg-blue-600 -> fondo azul intenso
+- text-white -> Texto blanco
+- p-4 -> Padding de 1 rem x = 16
+- rounded-lg -> Bordes redondeados 
+- text-2xl -> Tamaño de texto grande
